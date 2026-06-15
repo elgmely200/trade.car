@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Contact Us | Elite Motors - Luxury & Sports Cars</title>
+    <meta name="description" content="Contact Elite Motors - Get in touch with our team for test drives, inquiries, and support. We're here to help you find your dream car.">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="logo" href="index.html">
+                <img src="img/logo.png" alt="Elite Motors Logo">
+            </a>
+            <div class="menu-mob">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-item">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">Our Offers</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="toyota.html">Toyota</a></li>
+                        <li><a href="bmw.html">BMW</a></li>
+                        <li><a href="mercedes.html">Mercedes</a></li>
+                        <li><a href="porsche.html">Porsche</a></li>
+                        <li><a href="audi.html">Audi</a></li>
+                    </ul>
+                </li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-contact">
+            <div class="hero-content">
+                <h1>Contact Us</h1>
+                <p>We're here to help • Get in touch with our team</p>
+                <p class="slogan">"Your Dream Car Awaits"</p>
+            </div>
+        </section>
+
+        <!-- Google Maps Section -->
+        <section class="map-section">
+            <div class="section-header">
+                <span class="section-tag">Visit Us</span>
+                <h2>Find Our <span class="highlight">Showroom</span></h2>
+                <p>Come visit our flagship showroom in the heart of the city</p>
+            </div>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110502.60314191856!2d31.19150785!3d30.04441965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14583fa60cb21e69%3A0x2c82e2f4b4c5e6c3!2z2KfZhNiq2YrYsdipINin2YTYp9mG2YLYqQ!5e0!3m2!1sar!2seg!4v1734567890123!5m2!1sar!2seg" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Elite Motors Showroom Location">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section class="contact-form-section">
+            <div class="section-header">
+                <span class="section-tag">Get In Touch</span>
+                <h2>Send Us a <span class="highlight">Message</span></h2>
+                <p>Fill out the form below and we'll get back to you within 24 hours</p>
+            </div>
+            <div class="form-container">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+20 123 456 7890" required>
+                            <span class="error-message" id="phoneError"></span>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Test Drive / Inquiry / Support">
+                            <span class="error-message" id="subjectError"></span>
+                        </div>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="car">Interested Car (Optional)</label>
+                        <select id="car" name="car">
+                            <option value="">Select a car model</option>
+                            <option value="Toyota">Toyota</option>
+                            <option value="BMW">BMW</option>
+                            <option value="Mercedes">Mercedes</option>
+                            <option value="Porsche">Porsche</option>
+                            <option value="Audi">Audi</option>
+                        </select>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Tell us about your inquiry or which car you're interested in..." required></textarea>
+                        <span class="error-message" id="messageError"></span>
+                    </div>
+                    <div class="form-group full-width">
+                        <button type="submit" class="submit-btn">Send Message →</button>
+                    </div>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Contact Info Section -->
+        <section class="contact-info-section">
+            <div class="info-container">
+                <div class="info-card">
+                    <div class="info-icon">📍</div>
+                    <h3>Visit Us</h3>
+                    <p>123 Auto Street, Downtown</p>
+                    <p>Cairo, Egypt</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">📞</div>
+                    <h3>Call Us</h3>
+                    <p>+20 123 456 7890</p>
+                    <p>+20 123 456 7891</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">✉️</div>
+                    <h3>Email Us</h3>
+                    <p>info@elitemotors.com</p>
+                    <p>sales@elitemotors.com</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">⏰</div>
+                    <h3>Working Hours</h3>
+                    <p>Sat - Thu: 9:00 AM - 9:00 PM</p>
+                    <p>Friday: Closed</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // هامبرغر منيو + القائمة المنسدلة للموبايل + نموذج الاتصال (بدون PHP)
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburger = document.querySelector('.menu-mob');
+            const navMenu = document.querySelector('.nav-item');
+            const dropdownToggle = document.querySelector('.dropdown-toggle');
+            const dropdownMenu = document.querySelector('.dropdown-menu');
+            
+            // فتح/غلق القائمة الجانبية
+            if (hamburger && navMenu) {
+                hamburger.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    hamburger.classList.toggle('active');
+                    navMenu.classList.toggle('active');
+                    document.body.classList.toggle('menu-open');
+                });
+            }
+            
+            // إغلاق القائمة عند الضغط على أي رابط
+            document.querySelectorAll('.nav-item li a:not(.dropdown-toggle)').forEach(link => {
+                link.addEventListener('click', function() {
+                    if (hamburger) hamburger.classList.remove('active');
+                    if (navMenu) navMenu.classList.remove('active');
+                    document.body.classList.remove('menu-open');
+                });
+            });
+            
+            // دعم القائمة المنسدلة على الموبايل (نقرة بدل hover)
+            if (dropdownToggle && dropdownMenu) {
+                dropdownToggle.addEventListener('click', function(e) {
+                    if (window.innerWidth <= 768) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        const isOpen = dropdownMenu.style.display === 'flex';
+                        dropdownMenu.style.display = isOpen ? 'none' : 'flex';
+                        dropdownToggle.classList.toggle('active', !isOpen);
+                    }
+                });
+            }
+            
+            // إعادة تعيين القائمة المنسدلة عند تغيير حجم الشاشة
+            window.addEventListener('resize', function() {
+                if (window.innerWidth > 768) {
+                    if (dropdownMenu) dropdownMenu.style.display = '';
+                    if (dropdownToggle) dropdownToggle.classList.remove('active');
+                }
+            });
+            
+            // إغلاق القائمة الجانبية عند الضغط خارجها
+            document.addEventListener('click', function(e) {
+                if (navMenu && navMenu.classList.contains('active')) {
+                    if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+                        hamburger.classList.remove('active');
+                        navMenu.classList.remove('active');
+                        document.body.classList.remove('menu-open');
+                    }
+                }
+            });
+
+            // Real-time validation styling
+            document.querySelectorAll('.form-group input, .form-group textarea, .form-group select').forEach(field => {
+                field.addEventListener('input', function() {
+                    this.classList.remove('error');
+                    const errorSpan = this.parentElement.querySelector('.error-message');
+                    if (errorSpan) errorSpan.textContent = '';
+                    const statusDiv = document.getElementById('formStatus');
+                    if (statusDiv) statusDiv.innerHTML = '';
+                });
+            });
+        });
+
+        // Form Validation and Submit (بدون PHP - حفظ محلي أو إرسال عبر البريد)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            let isValid = true;
+            
+            // Clear previous errors
+            document.querySelectorAll('.error-message').forEach(el => el.textContent = '');
+            document.querySelectorAll('.form-group input, .form-group textarea').forEach(el => el.classList.remove('error'));
+            
+            // Name validation
+            const name = document.getElementById('name').value.trim();
+            if (name === '') {
+                document.getElementById('nameError').textContent = 'Please enter your full name';
+                document.getElementById('name').classList.add('error');
+                isValid = false;
+            } else if (name.length < 3) {
+                document.getElementById('nameError').textContent = 'Name must be at least 3 characters';
+                document.getElementById('name').classList.add('error');
+                isValid = false;
+            }
+            
+            // Phone validation
+            const phone = document.getElementById('phone').value.trim();
+            const phoneRegex = /^[\+\d\s\-\(\)]{10,}$/;
+            if (phone === '') {
+                document.getElementById('phoneError').textContent = 'Please enter your phone number';
+                document.getElementById('phone').classList.add('error');
+                isValid = false;
+            } else if (!phoneRegex.test(phone)) {
+                document.getElementById('phoneError').textContent = 'Please enter a valid phone number (e.g., +20 123 456 7890)';
+                document.getElementById('phone').classList.add('error');
+                isValid = false;
+            }
+            
+            // Email validation
+            const email = document.getElementById('email').value.trim();
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (email === '') {
+                document.getElementById('emailError').textContent = 'Please enter your email address';
+                document.getElementById('email').classList.add('error');
+                isValid = false;
+            } else if (!emailRegex.test(email)) {
+                document.getElementById('emailError').textContent = 'Please enter a valid email address (e.g., name@example.com)';
+                document.getElementById('email').classList.add('error');
+                isValid = false;
+            }
+            
+            // Message validation
+            const message = document.getElementById('message').value.trim();
+            if (message === '') {
+                document.getElementById('messageError').textContent = 'Please enter your message';
+                document.getElementById('message').classList.add('error');
+                isValid = false;
+            } else if (message.length < 10) {
+                document.getElementById('messageError').textContent = 'Message must be at least 10 characters';
+                document.getElementById('message').classList.add('error');
+                isValid = false;
+            }
+            
+            if (isValid) {
+                const submitBtn = document.querySelector('.submit-btn');
+                const statusDiv = document.getElementById('formStatus');
+                const originalText = submitBtn.textContent;
+                submitBtn.textContent = 'Sending...';
+                submitBtn.disabled = true;
+                
+                // تجميع البيانات
+                const formData = {
+                    name: name,
+                    phone: phone,
+                    email: email,
+                    subject: document.getElementById('subject').value.trim(),
+                    car: document.getElementById('car').value,
+                    message: message,
+                    date: new Date().toLocaleString()
+                };
+                
+                // حفظ البيانات في localStorage (للتجربة)
+                let messages = JSON.parse(localStorage.getItem('contactMessages') || '[]');
+                messages.push(formData);
+                localStorage.setItem('contactMessages', JSON.stringify(messages));
+                
+                // محاكاة إرسال البريد (للتجربة - في الإنتاج استخدم backend حقيقي)
+                setTimeout(() => {
+                    statusDiv.innerHTML = `<div class="success-message">✓ Thank you ${formData.name}! Your message has been sent successfully. We'll contact you within 24 hours.</div>`;
+                    statusDiv.style.display = 'block';
+                    document.getElementById('contactForm').reset();
+                    
+                    submitBtn.textContent = originalText;
+                    submitBtn.disabled = false;
+                    
+                    // إخفاء رسالة النجاح بعد 5 ثواني
+                    setTimeout(() => {
+                        statusDiv.style.display = 'none';
+                    }, 5000);
+                }, 1000);
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Main Page</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a class="logo" href="#">
+                <img src="img/logo.png" alt="Logo">
+            </a>
+            <div class="menu-mob">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-item">
+                <li>
+                    <a href="#">Home</a>
+                </li>
+                <li class="dropdown">
+                    <a href="#" class="dropdown-toggle">Our Offers</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="toyota.html">Toyota</a></li>
+                        <li><a href="bmw.html">BMW</a></li>
+                        <li><a href="mercedes.html">Mercedes</a></li>
+                        <li><a href="porsche.html">Porsche</a></li>
+                        <li><a href="audi.html">Audi</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="about.html">About Us</a>
+                </li>
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+            </ul>
+            
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+           <h1>Find Your Dream Car</h1>
+           <p>Best deals on luxury and sports cars</p>
+           <a href="contact.html" class="btn">Explore Cars</a>
+        </section>
+        <section class="brands">
+           <h2>Our Brands</h2>
+           <div class="brands-container">
+                <img src="img/BMW.png" alt="BMW">
+                <img src="img/AUDI.png" alt="Audi">
+                <img src="img/MERCEDES.png" alt="Mercedes">
+                <img src="img/PROSHE.png" alt="Porsche">
+                <img src="img/TOYOTA.png" alt="Toyota">
+           </div>
+        </section>
+    </main>
+    <script>
+        // منيو الهامبرغر + القائمة المنسدلة للموبايل
+        document.addEventListener('DOMContentLoaded', function() {
+            const hamburger = document.querySelector('.menu-mob');
+            const navMenu = document.querySelector('.nav-item');
+            const dropdownToggle = document.querySelector('.dropdown-toggle');
+            const dropdownMenu = document.querySelector('.dropdown-menu');
+            
+            // فتح/غلق القائمة الجانبية
+            if (hamburger && navMenu) {
+                hamburger.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    hamburger.classList.toggle('active');
+                    navMenu.classList.toggle('active');
+                    document.body.classList.toggle('menu-open');
+                });
+            }
+            
+            // إغلاق القائمة عند الضغط على أي رابط
+            document.querySelectorAll('.nav-item li a:not(.dropdown-toggle)').forEach(link => {
+                link.addEventListener('click', function() {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    document.body.classList.remove('menu-open');
+                    if (dropdownMenu) dropdownMenu.classList.remove('active');
+                    if (dropdownToggle) dropdownToggle.classList.remove('active');
+                });
+            });
+            
+            // دعم القائمة المنسدلة على الموبايل (نقرة بدل hover)
+            if (dropdownToggle && dropdownMenu) {
+                dropdownToggle.addEventListener('click', function(e) {
+                    // فقط على الشاشات الصغيرة
+                    if (window.innerWidth <= 768) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        
+                        dropdownMenu.classList.toggle('active');
+                        dropdownToggle.classList.toggle('active');
+                    }
+                });
+            }
+            
+            // إعادة تعيين القائمة المنسدلة عند تغيير حجم الشاشة
+            window.addEventListener('resize', function() {
+                if (window.innerWidth > 768) {
+                    if (dropdownMenu) dropdownMenu.classList.remove('active');
+                    if (dropdownToggle) dropdownToggle.classList.remove('active');
+                }
+            });
+            
+            // إغلاق القائمة الجانبية عند الضغط على الخلفية
+            document.addEventListener('click', function(e) {
+                if (navMenu && navMenu.classList.contains('active')) {
+                    if (!navMenu.contains(e.target) && !hamburger.contains(e.target)) {
+                        hamburger.classList.remove('active');
+                        navMenu.classList.remove('active');
+                        document.body.classList.remove('menu-open');
+                        if (dropdownMenu) dropdownMenu.classList.remove('active');
+                        if (dropdownToggle) dropdownToggle.classList.remove('active');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
